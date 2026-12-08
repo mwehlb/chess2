@@ -52,4 +52,3 @@ The rating lab compares a Random Forest model with the median two-year rating ch
 ## Limits
 
 FIDE lists do not represent every chess player in Mongolia and exclude unknown ages from age comparisons. Each snapshot contains a changing player group. The rating model is a historical estimate, not a promise; the games field is zero for many records and may provide limited signal. Clusters describe rating-list patterns, not causes of improvement, and inactive players may be underrepresented. The provided datasets contain player ratings and summaries, not game moves. Engine evaluations depend on Stockfish version and analysis depth. Puzzle positions are for practice and are not extracted from the Mongolia datasets. A credible claim that the app improves play would need multiple learners, before-and-after PGNs, and ideally a control group.
-# chess2

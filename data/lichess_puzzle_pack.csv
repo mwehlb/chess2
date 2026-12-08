@@ -1,0 +1,13 @@
+PuzzleId,FEN,Moves,Rating,Themes,GameUrl
+00IFk,r1b4r/ppk2ppp/2p5/3n2B1/2P5/6P1/P1P1B2P/2KR3R b - - 0 16,d5c3 g5f4 c7b6 c4c5 b6c5 f4e3,2133,attraction crushing long middlegame,https://lichess.org/aDBJY27j/black#32
+00IYg,r1b2r2/pp2npp1/1qn1p1k1/3pP1N1/3P3P/P7/1P1Q1PP1/RN2K2R b KQ - 0 13,f7f6 h4h5 g6h6 g5e6 h6h7 e6f8,1857,advantage discoveredAttack long middlegame,https://lichess.org/SWSWl6dS/black#26
+00JsQ,r1b1k1nr/pp1np2p/2q1Npp1/2P1p3/2B5/2N3B1/PPPR1PPP/2K4R b kq - 2 14,d7c5 d2d8 e8f7 d8f8,1820,mate mateIn2 middlegame short,https://lichess.org/5HP9frAd/black#28
+00Knu,r2q1rk1/p3bpp1/2pp1nb1/4p1Q1/8/1B3N1P/PPP3P1/R1B2RK1 b - - 0 18,f6e4 g5g6 d8b6 g1h2,1865,defensiveMove pin middlegame short,https://lichess.org/ICZqsNVs/black#36
+00LZf,r1b1kb1r/pppp1ppp/2n1p3/3nN3/3P2q1/4B3/PPP1BPPP/RN1Q1RK1 b kq - 9 8,d5e3 f2e3 g4g5 e5f7 g5e3 g1h1,2185,fork long opening,https://lichess.org/sVgQxr8Q/black#16
+00LZl,r2qkb1r/ppp2ppp/2n5/3pPb2/3n1B2/2NB1N2/PP3PPP/R2QK2R b KQkq - 3 9,f8b4 f3d4 c6d4 d1a4 d4c6 d3f5,2210,deflection fork long opening,https://lichess.org/jBb2kj01/black#18
+00M7w,r1b1k2r/ppp2ppp/2n5/2bBp3/2Pq4/3P1QP1/P2B1P1P/1R2K1NR b Kkq - 2 12,f7f6 g1e2 d4f2 f3f2 c5f2 e1f2,2276,crushing long opening,https://lichess.org/rhyiYyX3/black#24
+006XF,r5kr/pp1qb1p1/2p4p/3pPb1Q/3P4/2P1B3/PP4PP/R4RK1 b - - 1 17,f5e4 h5f7 g8h7 f1f6 e7f6 f7d7,2337,discoveredAttack exposedKing long middlegame sacrifice,https://lichess.org/Ynra1LLE/black#34
+03BKg,1rbq1k1r/p1p3pp/2nbPpn1/3N4/3P4/2P2Q2/PP3PPP/R1B1R1K1 b - - 2 18,c6e7 f3f6 g7f6 c1h6 f8g8 d5f6,2512,intermezzo long mateIn3 opening sacrifice,https://lichess.org/yChTknxk/black#36
+03CZE,r1bq1r1k/2p1b2p/p1np2p1/1p2p1P1/n3PN2/P1PP1Q2/BP3P2/RNB1K2R b KQ - 1 15,e5f4 h1h7 h8h7 f3h1 c8h3 h1h3 h7g7 h3h6,1867,attraction kingsideAttack mateIn4 middlegame sacrifice veryLong,https://lichess.org/M6jpbGRG/black#30
+03Oqv,r2qkn1R/p4pp1/2n1p3/1N1p2P1/1ppPPN2/5P2/PPPQ4/2K5 b q - 0 19,d8g5 h8f8 e8f8 f4e6 f7e6 d2g5,1970,attraction crushing discoveredAttack long middlegame,https://lichess.org/oYj5Qz1x/black#38
+03NHS,2bqr1k1/5pbp/4pnp1/rp1P4/8/1B3N1P/PB1Q1PP1/R3R1K1 b - - 0 19,f6d5 b2g7 g8g7 b3d5,2135,intermezzo middlegame,https://lichess.org/hFjQOH26/black#38
